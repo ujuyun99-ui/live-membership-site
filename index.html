@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#10151D">
 <meta property="og:title" content="[서비스명] · 전문가 라이브 방송">
 <meta property="og:description" content="전문가 라이브 방송과 다시보기를 한 번의 구독으로">
-<meta property="og:image" content="images/live-cover.webp">
+<meta property="og:image" content="images/hero-top5.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238DB8FF'/%3E%3Cpolyline points='5 22 12 15 17 20 27 10' fill='none' stroke='%230E1622' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,26 +32,25 @@
 
 <main class="container">
   <!-- 지금 방송 중 -->
-  <section class="hero" aria-label="지금 방송 중">
+  <section class="hero" aria-label="대표 방송">
     <div class="hero-main">
       <div class="player">
-        <img src="images/live-cover.webp" alt="" width="1344" height="756">
-        <div class="tags"><span class="badge-live">LIVE</span><span class="chip-dark">[시청자 수]명 시청 중</span></div>
-        <span class="area-label">방송 솔루션 플레이어 영역</span>
+        <img src="images/hero-top5.webp" alt="2027년 유망 섹터 TOP 5 방송 화면" width="1344" height="756">
+        <span class="area-label" style="top:auto;bottom:14px">방송 솔루션 플레이어 영역</span>
         <div class="center">
-          <a class="play-btn" href="live.html" aria-label="라이브 재생"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
+          <a class="play-btn" href="#replay" aria-label="다시보기 재생"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></a>
           <span class="chip-dark hide-m" style="display:flex;align-items:center;gap:6px"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>구독 회원 전용 방송이에요</span>
         </div>
       </div>
       <div class="hero-info">
         <div>
-          <p class="eyebrow">국내주식 · [전문가 A]</p>
-          <h1>장 시작 전 시황 브리핑</h1>
-          <p class="sub">오전 8:30 – 9:30 · 채팅으로 바로 질문할 수 있어요</p>
+          <p class="eyebrow">인기 다시보기 · [전문가 A]</p>
+          <h1>2027년 유망 섹터 TOP 5</h1>
+          <p class="sub">12월 16일 방송 · 1:08:20 · 구독 회원 전용</p>
         </div>
         <div class="btns" style="display:flex;gap:10px">
-          <a class="btn btn-primary" href="live.html">라이브 보기</a>
-          <a class="btn btn-ghost" href="live.html#chat">채팅 열기</a>
+          <a class="btn btn-primary" href="#replay">다시보기 재생</a>
+          <a class="btn btn-ghost" href="live.html">지금 라이브 보기</a>
         </div>
       </div>
     </div>
@@ -61,7 +60,7 @@
         <h2>오늘의 방송</h2><span class="hide-m" style="font-size:13px;color:var(--muted)" id="today-date"></span>
       </div>
       <ul>
-        <li class="on"><span class="t num">08:30</span><span class="info"><b>장 시작 전 시황 브리핑</b><span>[전문가 A]</span></span><span class="status live">방송 중</span></li>
+        <li class="on"><span class="t num">08:30</span><span class="info"><b><a href="live.html" style="color:inherit">[12월 결산 특집] 증권 라이브</a></b><span>[전문가 A]</span></span><span class="status live">방송 중</span></li>
         <li><span class="t num">11:00</span><span class="info"><b>오전장 실시간 종목 Q&amp;A</b><span>[전문가 B]</span></span><span class="status">예정</span></li>
         <li><span class="t num">15:40</span><span class="info"><b>장 마감 리뷰와 내일 전략</b><span>[전문가 C]</span></span><span class="status">예정</span></li>
         <li><span class="t num">20:00</span><span class="info"><b>재테크 상담 라이브</b><span>[전문가 D]</span></span><span class="status">예정</span></li>
@@ -101,17 +100,17 @@
       <h2 id="h-replay">다시보기</h2>
       <form class="search" id="replay-search">
         <label class="sr-only" for="q-expert">전문가</label>
-        <select id="q-expert"><option value="">전체 전문가</option><option>[전문가 A]</option><option>[전문가 B]</option><option>[전문가 D]</option><option>[전문가 E]</option></select>
+        <select id="q-expert"><option value="">전체 전문가</option><option>[전문가 A]</option><option>[전문가 B]</option><option>[전문가 E]</option></select>
         <label class="sr-only" for="q-date">방송 날짜</label>
         <input id="q-date" type="date">
         <button type="submit">검색</button>
       </form>
     </div>
     <div class="replays" id="replay-list">
-      <a class="replay" href="live.html" data-expert="[전문가 A]" data-date="2026-12-16"><span class="thumb"><img src="images/replay-anniversary.webp" alt="감사 1주년 기념 라이브 썸네일" loading="lazy" width="1344" height="756"><span class="duration">1:24:10</span></span><b>감사 1주년 기념 라이브</b><span class="meta">[전문가 A] · 12월 16일</span></a>
-      <a class="replay" href="live.html" data-expert="[전문가 D]" data-date="2026-12-16"><span class="thumb"><img src="images/replay-night-talk.webp" alt="새벽 고민상담소 썸네일" loading="lazy" width="1344" height="756"><span class="duration">52:10</span></span><b>새벽 고민상담소</b><span class="meta">[전문가 D] · 12월 16일</span></a>
-      <a class="replay" href="live.html" data-expert="[전문가 B]" data-date="2026-12-15"><span class="thumb"><img src="images/replay-room-tour.webp" alt="작업실 룸투어 썸네일" loading="lazy" width="1344" height="756"><span class="duration">47:05</span></span><b>작업실 룸투어 &amp; 방송 장비 공개</b><span class="meta">[전문가 B] · 12월 15일</span></a>
-      <a class="replay" href="live.html" data-expert="[전문가 E]" data-date="2026-12-15"><span class="thumb"><img src="images/replay-horror-game.webp" alt="공포게임 방송 썸네일" loading="lazy" width="1344" height="756"><span class="duration">1:04:32</span></span><b>공포게임 하다가 심장 멎을 뻔</b><span class="meta">[전문가 E] · 12월 15일</span></a>
+      <a class="replay" href="live.html" data-expert="[전문가 A]" data-date="2026-12-16"><span class="thumb"><img src="images/replay-2026-review.webp" alt="2026년 증시 총결산 &amp; 2027년 주도주 대전망 썸네일" loading="lazy" width="1344" height="756"><span class="duration">1:12:08</span></span><b>2026년 증시 총결산 &amp; 2027년 주도주 대전망</b><span class="meta">[전문가 A] · 12월 16일</span></a>
+      <a class="replay" href="live.html" data-expert="[전문가 A]" data-date="2026-12-16"><span class="thumb"><img src="images/replay-kospi-5100.webp" alt="5,100선 사수 공방, 연말 반등 vs 저가 매수 썸네일" loading="lazy" width="1344" height="756"><span class="duration">58:47</span></span><b>5,100선 사수 공방, 연말 반등 vs 저가 매수</b><span class="meta">[전문가 A] · 12월 16일</span></a>
+      <a class="replay" href="live.html" data-expert="[전문가 B]" data-date="2026-12-15"><span class="thumb"><img src="images/replay-semiconductor-ai.webp" alt="반도체·AI, 지금이 저가 매수 타이밍일까? 썸네일" loading="lazy" width="1344" height="756"><span class="duration">52:10</span></span><b>반도체·AI, 지금이 저가 매수 타이밍일까?</b><span class="meta">[전문가 B] · 12월 15일</span></a>
+      <a class="replay" href="live.html" data-expert="[전문가 E]" data-date="2026-12-15"><span class="thumb"><img src="images/replay-fomc.webp" alt="금리 발표 속보, 미국 증시 대응과 한국 증시 영향 썸네일" loading="lazy" width="1344" height="756"><span class="duration">1:04:32</span></span><b>금리 발표 속보, 미국 증시 대응과 한국 증시 영향</b><span class="meta">[전문가 E] · 12월 15일</span></a>
     </div>
     <p class="empty" id="replay-empty" hidden>조건에 맞는 방송이 없어요.</p>
   </section>
